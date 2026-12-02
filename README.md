@@ -2,10 +2,6 @@
 
 I built a self-hosted meeting platform for a client that needed scheduling and video inside an existing application. A host could schedule a recurring session, manage the room, and review attendance and recordings afterward. The client application kept ownership of user accounts and business rules.
 
-![Fictional host dashboard illustrating scheduling, attendance, and recording](assets/host-dashboard.svg)
-
-*Portfolio mockup with fictional data. Open [the demo dashboard](demo.html) locally to explore the example.*
-
 ## What I built
 
 | Area | Implementation |
